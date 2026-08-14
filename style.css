@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef1f7;
+}
+
+.calculator {
+  background: #2f7fe0;
+  border-radius: 20px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.display {
+  background: #eaf1fb;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+}
+
+.display input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: right;
+  font-size: 2rem;
+  color: #1a1a1a;
+  outline: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 18px 0;
+  font-size: 1.3rem;
+  color: #fff;
+  cursor: pointer;
+  background: #1f63c4;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  background: #185099;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn.number {
+  background: #1f63c4;
+}
+
+.btn.operator {
+  background: #16407a;
+}
+
+.btn.equal {
+  background: #ffb400;
+  grid-row: span 2;
+}
+
+.btn.clear,
+.btn.delete {
+  background: #e04141;
+}
+
+.zero {
+  grid-column: span 2;
+}
